@@ -29,6 +29,7 @@ Clinics get many requests through website forms. Someone has to read each one to
 | 🧾 **Clean logs** | Logs and errors contain only the ID |
 | 📇 **Ready for the clinic team** | Every request lands in HubSpot with AI urgency, specialty, lead status and a short summary |
 | ✅ **Tested** | Unit tests for each module (masking, classification, HubSpot sync) |
+| 🖥️ **Live demo** | A simple web form shows the full flow on a call, from the patient's message to the HubSpot contact |
 
 **Business impact:** the front desk sees requests already sorted in the CRM, urgent cases first. And the clinic can use AI without giving patient identity to the AI provider.
 
@@ -63,6 +64,9 @@ Claude gets only three things: the UUID, the masked message and the source of th
 
 ### 4. HubSpot sync
 The agent searches HubSpot by email and creates or updates the contact. It fills custom properties: patient UUID, AI urgency, AI specialty, AI qualified, AI summary. A setup script creates these properties if they don't exist yet.
+
+### 5. Demo form and test patients
+A simple HTML form sends a request to the agent and shows the result, so I can run the whole flow live. A seed script adds 5 fake test patients. One of them is an emergency, and one has personal data written inside the message, so both safety rules are easy to show.
 
 ---
 
