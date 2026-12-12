@@ -1,6 +1,6 @@
 # Nataliya Kuziv — AI & n8n Automation Portfolio
 
-![Nataliya Kuziv, n8n and AI automation](assets/banner.png)
+![AI automation that works with people: n8n, AI agents, CRM and API integrations](assets/banner.png)
 
 I build AI-powered automations that take repetitive work off your team: sales pipelines, CRM sync, data enrichment, and AI agents that run reliably in production.
 
