@@ -2,6 +2,8 @@
 
 **n8n · PostgreSQL · OpenAI · SendGrid**
 
+![AI-powered B2B sales pipeline](images/cover.png)
+
 > 🔒 This project is under NDA. Client name, people, data, and internal identifiers are left out. The description below is generalized.
 
 | | |
