@@ -11,7 +11,7 @@ I focus on business results first and technology second.
 
 ## Case studies
 
-28 projects, grouped by type. Each page shows the problem, how the automation works, the result and screenshots where I can share them.
+29 projects, grouped by type. Each page shows the problem, how the automation works, the result and screenshots where I can share them.
 
 ### Client projects
 
@@ -42,6 +42,7 @@ Real client work under NDA. Descriptions are generalized.
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Website contact form to HubSpot CRM: every message becomes a lead](case-studies/website-lead-form-hubspot/README.md) | Sends website messages straight to HubSpot as leads, with an email alert and no email app needed | HTML · JavaScript · HubSpot Forms API · HubSpot CRM |
 | [HubSpot CRM setup: sales pipeline, deals & email sync](case-studies/hubspot-crm-setup/README.md) | One CRM where a small sales team sees every deal, its stage and its emails | HubSpot (pipelines, properties, workflows, email sync) |
 | [Make automation: ActiveCampaign to HubSpot contact & deal sync](case-studies/activecampaign-hubspot-sync-make/README.md) | Passes each contact to HubSpot, creates a deal and links both records with IDs | Make (Integromat) · ActiveCampaign · HubSpot |
 | [Zapier automation: ClickFunnels leads to a Google Sheets CRM](case-studies/zapier-clickfunnels-leads-sheets/README.md) | Adds new leads and updates existing ones, so the CRM sheet has no duplicates | Zapier · ClickFunnels · Google Sheets |
