@@ -53,21 +53,33 @@ And even when a message did arrive, it lived only in my inbox, not in my CRM.
 
 ## Screenshots
 
-**The contact form on the website**
+**The website: services, case studies, my path and the contact form**
 
-![The contact form on the website](images/screen-01.png)
+![The website: services, case studies, my path and the contact form](images/screen-01.jpg)
+
+**The contact form**
+
+![The contact form](images/screen-02.png)
 
 **What the visitor sees after sending**
 
-![What the visitor sees after sending](images/screen-02.png)
+![What the visitor sees after sending](images/screen-03.png)
 
-**The new contact in HubSpot with the form data**
+**The email alert from HubSpot**
 
-![The new contact in HubSpot with the form data](images/screen-03.png)
+![The email alert from HubSpot](images/screen-04.png)
+
+**The new contact in HubSpot: stage Lead, form data and source page**
+
+![The new contact in HubSpot: stage Lead, form data and source page](images/screen-05.png)
+
+**The form in HubSpot: submissions come through, 0 in spam**
+
+![The form in HubSpot: submissions come through, 0 in spam](images/screen-06.png)
 
 **Email notifications set up in the HubSpot form**
 
-![Email notifications set up in the HubSpot form](images/screen-04.png)
+![Email notifications set up in the HubSpot form](images/screen-07.png)
 
 ---
 
